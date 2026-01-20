@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eman Gamal - Pharmacist & Data Science Researcher</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --navy: #001f3f;
+            --light-navy: #003d7a;
+            --accent: #0074D9;
+            --light-bg: #f4f7fa;
+            --white: #ffffff;
+            --text: #333333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--navy) 0%, var(--light-navy) 100%);
+            color: var(--white);
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .profile-section {
+            margin-bottom: 30px;
+        }
+
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 5px solid var(--white);
+            object-fit: cover;
+            margin-bottom: 20px;
+            background: var(--light-bg);
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+            margin-bottom: 20px;
+        }
+
+        .usp {
+            max-width: 800px;
+            margin: 20px auto;
+            font-size: 1.1em;
+            line-height: 1.8;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        section {
+            padding: 60px 20px;
+        }
+
+        section:nth-child(even) {
+            background: var(--light-bg);
+        }
+
+        h2 {
+            color: var(--navy);
+            font-size: 2em;
+            margin-bottom: 40px;
+            text-align: center;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: var(--accent);
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .skill-card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .skill-card h3 {
+            color: var(--navy);
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+
+        .skill-card ul {
+            list-style: none;
+        }
+
+        .skill-card li {
+            padding: 8px 0;
+            border-bottom: 1px solid var(--light-bg);
+        }
+
+        .skill-card li:last-child {
+            border-bottom: none;
+        }
+
+        .experience-timeline {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .timeline-item {
+            background: var(--white);
+            padding: 25px;
+            margin-bottom: 20px;
+            border-left: 4px solid var(--accent);
+            border-radius: 5px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .timeline-date {
+            color: var(--accent);
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .timeline-item h3 {
+            color: var(--navy);
+            margin-bottom: 10px;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .project-card {
+            background: var(--white);
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+            min-height: 200px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .project-placeholder {
+            font-size: 3em;
+            color: var(--light-navy);
+            margin-bottom: 15px;
+        }
+
+        .project-card h3 {
+            color: var(--navy);
+            margin-bottom: 10px;
+        }
+
+        footer {
+            background: var(--navy);
+            color: var(--white);
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        .contact-info {
+            margin-top: 15px;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2em;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="profile-section">
+            <img src="profile-photo.jpg" alt="Eman Gamal" class="profile-img">
+            <h1>Eman Gamal</h1>
+            <p class="subtitle">Pharmacist | Medical Writer | Data Science Researcher</p>
+        </div>
+        <div class="usp">
+            Driven pharmacist with a robust foundation in clinical practice and a strong focus on research and data analysis. Currently serving as Concept Development at Kirovest Pharmaceuticals, I apply my expertise in pharmacology, clinical research, and data science to contribute to innovative research projects. Passionate about advancing healthcare through evidence-based research, I aim to bridge the gap between pharmaceutical sciences and data-driven decision-making to improve clinical outcomes.
+        </div>
+    </header>
+
+    <section id="skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Technical Skills</h3>
+                    <ul>
+                        <li>Data Entry & Management</li>
+                        <li>Microsoft Office Suite</li>
+                        <li>Python (Basic)</li>
+                        <li>Data Analytics</li>
+                        <li>Excel for Data Analysis</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <h3>Research & Clinical</h3>
+                    <ul>
+                        <li>Medical Writing</li>
+                        <li>Clinical Research</li>
+                        <li>Good Clinical Practice (GCP)</li>
+                        <li>Clinical Trial Design</li>
+                        <li>Drug Discovery & Development</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <h3>Professional Skills</h3>
+                    <ul>
+                        <li>Problem-Solving</li>
+                        <li>Hard Working</li>
+                        <li>Team Collaboration</li>
+                        <li>Communication</li>
+                        <li>Arabic (Native)</li>
+                        <li>English (B2)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience">
+        <div class="container">
+            <h2>Professional Experience</h2>
+            <div class="experience-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">Present</div>
+                    <h3>Concept Development</h3>
+                    <p>Kirovest Pharmaceuticals</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">08/2024 – 05/2025</div>
+                    <h3>Medical Writer & Data Management Specialist</h3>
+                    <p>Advanced Research Center (ARC)</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">07/2023 - 12/2023</div>
+                    <h3>Community Pharmacist</h3>
+                    <p>El-Ezaby Pharmacies</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-placeholder">📊</div>
+                    <h3>Project 1</h3>
+                    <p>Coming Soon</p>
+                </div>
+                <div class="project-card">
+                    <div class="project-placeholder">🔬</div>
+                    <h3>Project 2</h3>
+                    <p>Coming Soon</p>
+                </div>
+                <div class="project-card">
+                    <div class="project-placeholder">💊</div>
+                    <h3>Project 3</h3>
+                    <p>Coming Soon</p>
+                </div>
+                <div class="project-card">
+                    <div class="project-placeholder">📈</div>
+                    <h3>Project 4</h3>
+                    <p>Coming Soon</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education">
+        <div class="container">
+            <h2>Education & Certifications</h2>
+            <div class="experience-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">2025 - 2027 (In Progress)</div>
+                    <h3>Diploma in Data Science</h3>
+                    <p>Faculty of Graduate Studies for Statistical Research, Cairo University</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2018 - 2023</div>
+                    <h3>Bachelor of Pharmacy - Excellent with Honors</h3>
+                    <p>Faculty of Pharmacy, Ain Shams University</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>Recent Certifications</h3>
+                    <ul style="margin-top: 10px;">
+                        <li>Design and Interpretation of Clinical Trials - Coursera (02/2025)</li>
+                        <li>Introduction to Data Analytics - IBM/Coursera (01/2025)</li>
+                        <li>Excel Basics for Data Analysis - IBM/Coursera (01/2025)</li>
+                        <li>Understanding Medical Research - Coursera (08/2024)</li>
+                        <li>Good Clinical Practice Course - NIDA (04/2024)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Eman Gamal. All rights reserved.</p>
+        <div class="contact-info">
+            <p>Pharmacist | Medical Writer | Data Science Researcher</p>
+        </div>
+    </footer>
+</body>
+</html>
